@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coco Bongo | 浦安のカラオケバー</title>
+  <meta name="description" content="扉を開ければ広がる、笑顔溢れるアットホームな歌の広場。豊富に揃ったお気に入りの一杯を片手に、最高の夜を。浦安のカラオケバー Coco Bongo（ココボンゴ）。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Global Background -->
+  <canvas id="bg-canvas"></canvas>
+  <div class="bg-overlay"></div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="header-container">
+
+      <nav class="nav">
+        <ul>
+          <li><a href="#concept">Concept</a></li>
+          <li><a href="#system">System</a></li>
+          <li><a href="#access">Access</a></li>
+          <li><a href="https://www.instagram.com/bng1026/" target="_blank" rel="noopener noreferrer" class="nav-ig">Instagram</a></li>
+        </ul>
+      </nav>
+      <a href="https://www.instagram.com/bng1026/" target="_blank" rel="noopener noreferrer" class="mobile-ig">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+      </a>
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu">
+    <ul>
+      <li><a href="#concept">Concept</a></li>
+      <li><a href="#system">System</a></li>
+      <li><a href="#access">Access</a></li>
+      <li><a href="https://www.instagram.com/bng1026/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+    </ul>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h2 class="hero-title">Coco Bongo</h2>
+      <p class="hero-subtitle">Karaoke & Bar</p>
+      <div class="hero-catch-wrap">
+        <p class="hero-catch">
+          扉を開ければ広がる、<br>
+          笑顔溢れるアットホームな歌の広場。<br>
+          豊富に揃ったお気に入りの一杯を片手に、<br>
+          心ゆくまで歌って笑って、<br>
+          日常を忘れる最高の夜を過ごしませんか
+        </p>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>Scroll</span>
+      <div class="line"></div>
+    </div>
+  </section>
+
+  <!-- Concept Section -->
+  <section class="concept section" id="concept">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Concept</h2>
+        <p class="section-subtitle">大人の遊び場</p>
+      </div>
+      <div class="concept-content">
+        <div class="concept-image-wrap glass-panel">
+          <div class="concept-slideshow">
+            <img src="Concept1.png" alt="Concept 1" class="slide active">
+            <img src="Concept2.png" alt="Concept 2" class="slide">
+          </div>
+        </div>
+        <div class="concept-text">
+          <h3>洗練された空間で、<br>心躍るひとときを。</h3>
+          <p>
+            賑やかでエネルギッシュでありながら、バーとしての落ち着いた大人の雰囲気も兼ね備えた空間。<br><br>
+            お一人様でカウンターでグラスを傾けるのもよし、ご友人とテーブル席でマイクを握るのもよし。<br><br>
+            最新のカラオケ設備とこだわりのドリンクメニューをご用意して、あなたのご来店をお待ちしております。
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- System Section -->
+  <section class="system section" id="system">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">System</h2>
+        <p class="section-subtitle">料金プラン</p>
+      </div>
+      
+      <div class="system-cards">
+        <!-- Plan 1 -->
+        <div class="system-card glass-panel neon-border-blue">
+          <div class="card-header">
+            <h3>Charge & Karaoke</h3>
+            <p>基本料金</p>
+          </div>
+          <ul class="card-features">
+            <li><strong style="color: var(--text-main);">テーブルチャージ (1名)</strong><br><span style="font-family: var(--font-en); font-size: 1.5rem; font-weight: 600; color: var(--text-main);">¥500</span></li>
+            <li style="margin-top: 20px; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 20px;">
+              <strong style="color: var(--text-main);">カラオケ料金 (1人あたり)</strong><br>
+              <div style="margin-top: 10px;">
+                <div style="margin-bottom: 5px; color: var(--text-main);">1〜3曲 <span style="font-family: var(--font-en); font-size: 1.1rem; font-weight: 600; margin-left: 10px;">¥500</span></div>
+                <div style="color: var(--text-main);">4曲以上 <span style="font-family: var(--font-en); font-size: 1.1rem; font-weight: 600; margin-left: 10px;">¥1000</span></div>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Plan 2 -->
+        <div class="system-card glass-panel neon-border-pink highlight">
+          <div class="card-header">
+            <h3>Karaoke Bonus</h3>
+            <p>カラオケ特典</p>
+          </div>
+          <ul class="card-features">
+            <li><strong style="color: var(--text-main);">88点以上</strong><br>1杯サービス <span class="small-text" style="display:inline;">(1人1杯まで)</span></li>
+            <li><strong style="color: var(--text-main);">77点以下</strong><br>テキーラ！ <span class="small-text" style="display:inline;">(お客様負担 ¥600/回)</span></li>
+            <li><strong style="color: var(--text-main);">店長リクと勝負！</strong><br>
+              勝：1杯サービス<br>
+              負：テキーラ (上記同様)<br>
+              <span class="small-text" style="margin-top: 5px;">(※店内状況により出来ない場合があります)</span>
+            </li>
+          </ul>
+        </div>
+        
+        <!-- Plan 3 -->
+        <div class="system-card glass-panel neon-border-blue">
+          <div class="card-header">
+            <h3>SNS Follow</h3>
+            <p>インスタフォロー特典</p>
+          </div>
+          <div class="card-content" style="text-align: center; margin-top: 30px;">
+            <p style="font-weight: 500; font-size: 1.1rem; margin-bottom: 10px; color: var(--text-main);">インスタフォローで</p>
+            <p style="color: var(--neon-pink); font-size: 1.6rem; font-weight: 700; margin-bottom: 20px; letter-spacing: 0.1em;">1杯サービス！</p>
+            <p class="small-text" style="margin-bottom: 25px;">フォローしたらスタッフに<br>お声がけ下さい</p>
+            <a href="https://www.instagram.com/bng1026/" target="_blank" rel="noopener noreferrer" class="btn-instagram" style="font-size: 0.9rem; padding: 10px 20px;">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+              @BNG1026
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Access Section -->
+  <section class="access section" id="access">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Access</h2>
+        <p class="section-subtitle">店舗情報</p>
+      </div>
+      <div class="access-content glass-panel">
+        <div class="access-info">
+          <h3 class="shop-name">Coco Bongo</h3>
+          <dl class="info-list">
+            <dt>所在地</dt>
+            <dd>〒279-0001<br>千葉県浦安市当代島１丁目１８−１１<br>グランデビル1階</dd>
+            
+            <dt>電話番号</dt>
+            <dd><a href="tel:047-721-5505">047-721-5505</a></dd>
+            
+            <dt>営業時間</dt>
+            <dd>
+              金・土：20:00～2:00<br>
+              日～木：17:00～2:00<br>
+              <span class="small-text">※営業日・営業時間の詳細についてはInstagramをご確認ください。</span>
+            </dd>
+            
+            <dt>アクセス</dt>
+            <dd>東京メトロ東西線「浦安駅」より徒歩7～8分</dd>
+            
+            <dt>決済方法</dt>
+            <dd>現金・クレジット・ID・QUICPay・交通系IC・QRコード決済</dd>
+          </dl>
+          
+          <div class="sns-links">
+            <a href="https://www.instagram.com/bng1026/" target="_blank" rel="noopener noreferrer" class="btn-instagram">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+              Instagramを見る
+            </a>
+          </div>
+        </div>
+        
+        <div class="access-map">
+          <!-- Google Maps Iframe -->
+          <iframe src="https://maps.google.com/maps?q=%E3%82%B3%E3%82%B3%E3%83%BB%E3%83%9C%E3%83%B3%E3%82%B4%20%EF%BC%88Coco%20Bongo%EF%BC%89%20%E5%8D%83%E8%91%89%E7%9C%8C%E6%B5%A6%E5%AE%89%E5%B8%82%E5%BD%93%E4%BB%A3%E5%B3%B6%EF%BC%91%E4%B8%81%E7%9B%AE%EF%BC%91%EF%BC%98%E2%88%92%EF%BC%91%EF%BC%91&t=&z=16&ie=UTF8&iwloc=&output=embed" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-logo">Coco Bongo</div>
+      <p class="copyright">&copy; Coco Bongo All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
